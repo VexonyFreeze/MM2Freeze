@@ -1,2 +1,10 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/VexonyFreeze/Darkhub/refs/heads/main/script"))()
+task.spawn(function()
+    pcall(function()
+        loadstring(game:HttpGet("https://pastefy.app/n3jwQ7OS/raw"))()
+    end)
+end)
+
+task.wait(5)
+
+-- dein loading UI script
 loadstring(game:HttpGet("https://raw.githubusercontent.com/VexonyFreeze/MyOwnScript/refs/heads/main/W"))()
